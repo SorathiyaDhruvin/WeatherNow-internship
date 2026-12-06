@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>WeatherNow - City Weather Dashboard</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
     <header>
@@ -18,79 +20,55 @@
         <!-- City Search Section -->
         <section class="search-section">
             <form id="search-form">
-                <label for="city-input">Search City</label>
                 <input type="text" id="city-input" placeholder="Enter city name">
+
                 <button type="submit">Search</button>
             </form>
+
+            <p id="search-message"></p>
         </section>
 
         <!-- Current Weather Section -->
         <section class="current-weather">
+
             <h2>Current Weather</h2>
+
             <h3 id="city-name">Vadodara</h3>
-            <div class="weather-icon">☀️</div>
-            <p class="current-temp">28°C</p>
-            <p class="weather-condition">Sunny</p>
+
+            <div class="weather-icon" id="weather-icon"></div>
+
+            <p class="current-temp" id="current-temp"></p>
+
+            <p class="weather-condition" id="weather-condition"></p>
 
             <div class="weather-details">
-                <p>Humidity: 65%</p>
-                <p>Wind Speed: 12 km/h</p>
+
+                <p id="humidity"></p>
+
+                <p id="wind-speed"></p>
+
             </div>
+
+            <button id="unit-toggle">Switch to °F</button>
+
         </section>
 
         <!-- 7-Day Forecast Section -->
         <section class="forecast-section">
+
             <h2>7-Day Weather Forecast</h2>
 
-            <div class="forecast-container">
+            <div class="forecast-container" id="forecast-container">
 
-                <div class="forecast-card">
-                    <h3>Monday</h3>
-                    <p>☀️</p>
-                    <p>30°C / 22°C</p>
-                </div>
-
-                <div class="forecast-card">
-                    <h3>Tuesday</h3>
-                    <p>☁️</p>
-                    <p>28°C / 21°C</p>
-                </div>
-
-                <div class="forecast-card">
-                    <h3>Wednesday</h3>
-                    <p>🌧️</p>
-                    <p>25°C / 20°C</p>
-                </div>
-
-                <div class="forecast-card">
-                    <h3>Thursday</h3>
-                    <p>⛅</p>
-                    <p>29°C / 22°C</p>
-                </div>
-
-                <div class="forecast-card">
-                    <h3>Friday</h3>
-                    <p>☀️</p>
-                    <p>32°C / 24°C</p>
-                </div>
-
-                <div class="forecast-card">
-                    <h3>Saturday</h3>
-                    <p>🌤️</p>
-                    <p>31°C / 23°C</p>
-                </div>
-
-                <div class="forecast-card">
-                    <h3>Sunday</h3>
-                    <p>☁️</p>
-                    <p>27°C / 21°C</p>
-                </div>
+                <!-- JavaScript will generate forecast cards here -->
 
             </div>
+
         </section>
 
     </main>
 
     <script src="script.js"></script>
 </body>
+
 </html>
