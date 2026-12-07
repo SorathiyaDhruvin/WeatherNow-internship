@@ -28,12 +28,25 @@
             <p id="search-message"></p>
         </section>
 
+        <section class="saved-cities-section">
+            <h3>My Saved Cities</h3>
+
+            <div id="saved-cities-container">
+                <!-- JavaScript will generate saved city buttons -->
+            </div>
+        </section>
         <!-- Current Weather Section -->
         <section class="current-weather">
 
             <h2>Current Weather</h2>
 
-            <h3 id="city-name">Vadodara</h3>
+            <div class="city-heading">
+                <h3 id="city-name">Vadodara</h3>
+
+                <button id="save-city-btn" type="button">
+                    + Save City
+                </button>
+            </div>
 
             <div class="weather-icon" id="weather-icon"></div>
 
