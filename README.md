@@ -3,8 +3,8 @@
 A responsive weather dashboard that lets users search for a city, view current weather conditions, and check a 7-day forecast.
 
 ![WeatherNow dashboard preview](WeatherNow-preview.webp)
-![WeatherNow dashboard preview](Screenshot 2026-12-11 155716.png)
-![WeatherNow dashboard preview](Screenshot 2026-12-11 155744.png)
+![WeatherNow dashboard preview](WeatherNow-preview2.png)
+![WeatherNow dashboard preview](WeatherNow-preview3.png)
 
 ## Features
 
